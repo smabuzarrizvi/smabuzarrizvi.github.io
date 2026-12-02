@@ -61,7 +61,8 @@
         "Kolmogorov-Arnold Networks",
         "6G Networks"
       ],
-      "summary": "Quantum fusion learning for 6G networks, built on Kolmogorov-Arnold networks."
+      "summary": "Quantum fusion learning for 6G networks, built on Kolmogorov-Arnold networks.",
+      "citations": 1
     },
     {
       "id": "duong2026qmldrug",
@@ -82,7 +83,7 @@
         "Survey",
         "Drug Discovery"
       ],
-      "citations": 4,
+      "citations": 8,
       "summary": "A taxonomy of quantum machine learning for drug discovery, with open challenges and a road ahead."
     },
     {
@@ -104,7 +105,7 @@
         "Quantum Optimization",
         "Intelligent Transportation"
       ],
-      "citations": 5,
+      "citations": 7,
       "summary": "VQE-based traffic routing and EV charging scheduling for intelligent transportation systems."
     },
     {
@@ -126,7 +127,7 @@
         "Hybrid Quantum-Classical",
         "Computer Vision"
       ],
-      "citations": 27,
+      "citations": 29,
       "summary": "Hybrid quantum–classical models for vision tasks.",
       "selected": true
     },
@@ -148,7 +149,7 @@
         "Semantic Communication",
         "Industrial CPS"
       ],
-      "citations": 19,
+      "citations": 21,
       "summary": "Brings semantic, task-level communication to quantum links in industrial cyber-physical networks.",
       "selected": true
     },
@@ -274,7 +275,7 @@
         "Readout Errors",
         "Transfer Learning"
       ],
-      "citations": 4,
+      "citations": 6,
       "summary": "Adaptive readout error mitigation that uses transfer learning.",
       "selected": true
     },
