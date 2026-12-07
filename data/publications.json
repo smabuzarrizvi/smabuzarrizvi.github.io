@@ -15,6 +15,7 @@
       "authors": "J.U. Rehman, N. Iqbal, S.M.A. Rizvi, H. Shin",
       "venue": "Scientific Reports",
       "year": 2026,
+      "impactFactor": "4.9",
       "themes": [
         "qcomm"
       ],
@@ -53,6 +54,7 @@
       "venue": "IEEE Transactions on Network Science and Engineering",
       "year": 2026,
       "volume": "13",
+      "impactFactor": "7.9",
       "themes": [
         "qml"
       ],
@@ -83,7 +85,7 @@
         "Survey",
         "Drug Discovery"
       ],
-      "citations": 8,
+      "citations": 7,
       "summary": "A taxonomy of quantum machine learning for drug discovery, with open challenges and a road ahead."
     },
     {
@@ -105,7 +107,7 @@
         "Quantum Optimization",
         "Intelligent Transportation"
       ],
-      "citations": 7,
+      "citations": 8,
       "summary": "VQE-based traffic routing and EV charging scheduling for intelligent transportation systems."
     },
     {
@@ -172,7 +174,7 @@
         "Quantum MIMO",
         "Pure-Loss Channels"
       ],
-      "citations": 6,
+      "citations": 7,
       "summary": "Multi-mode (MIMO) quantum communication when pure-loss channels are correlated across modes."
     },
     {

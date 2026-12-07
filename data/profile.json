@@ -25,8 +25,8 @@
   ],
   "metrics": {
     "_comment": "Optional. Copy these from your Google Scholar profile and update 'asOf'. Leave a value as null to hide its card.",
-    "citations": 100,
-    "hIndex": 6,
+    "citations": 101,
+    "hIndex": 7,
     "i10Index": 3,
     "asOf": "Dec 2026"
   },
